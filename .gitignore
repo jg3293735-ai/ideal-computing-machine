@@ -1,18 +1,30 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+server.log
+*.log
+__pycache__/
+.agent_tmp/
+.env
+context_mapper.json
+force_deploy.txt
+*.bak
+README.local.md
 
-# Other files and folders
-.settings/
+# Local Netlify folder
+.netlify
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Netlify CLI (مثبّت محلياً للنشر، لا يلزم في الإنتاج)
+node_modules/
+package-lock.json
+package.json
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# كاش صفحات المنتجات الديناميكية (يُولَّد تلقائياً)
+.products-cache.json
+
+# إعدادات Firebase المولّدة من متغيّرات البيئة عند البناء (build_env_js.py)
+assets/js/firebase-env.js
+
+# حِزَم التوزيع/النسخ الاحتياطية (تُبنى عند الطلب، لا تُرفع)
+*.zip
+
+# ═══ ملفات خاصة لا تُرفع للمستودع ═══
+# ملفات الأسرار المحلية داخل _private (تبقى على الخادم فقط)
+_private/secrets/
